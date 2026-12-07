@@ -1,0 +1,6 @@
+name=Nightmare
+version=0.2.0
+author=Kibokit
+description=Adds a fourth difficulty: collect all 54 sacks while two monsters hunt at speed 10. Eye view shows both monsters side by side.
+api=0.2.0
+order=200
