@@ -2,4 +2,4 @@
 
 Eyes — The Horror Game and Unity belong to their respective rights holders. This project is unofficial and includes no game assemblies, resources, or Unity runtime. The MIT license covers only the original mod/installer code.
 
-Mono.Cecil 0.11.5 (MIT) is a build/installation dependency, downloaded from NuGet or provided separately by the user. Project and license: https://github.com/jbevain/cecil ; package: https://www.nuget.org/packages/Mono.Cecil/0.11.5 . It is not bundled in these release ZIPs.
+Mono.Cecil 0.11.5 (net40, MIT) is an installer/build dependency. Windows release archives produced by the updated build-release.ps1 bundle it under tools/Mono.Cecil.dll, alongside its full license in tools/Mono.Cecil-LICENSE.txt. Older archives and source-only distributions may still need the official NuGet package or -CecilPath. Upstream: https://github.com/jbevain/cecil/tree/0.11.5 ; package: https://www.nuget.org/packages/Mono.Cecil/0.11.5 . No original or patched game binaries are distributed.
